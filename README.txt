@@ -1,12 +1,14 @@
 # NourishLoop
 
+GitHub: https://github.com/Aleesha-lish/nourishloop
+
 NourishLoop is a local food-waste redistribution platform. People and shops with spare food
 can list it on the site, and local charities (food banks, pantries, community kitchens) can
 request and collect that food instead of it being thrown away. The site also has a small
 wellness tracker for users, a rewards points system, and a funding page where supporters can
 pledge help without food.
 
-This project was built for the SWE6011 module as a PHP / MySQL web application that runs
+This project was built for the SWE6010 module as a PHP / MySQL web application that runs
 locally on XAMPP.
 
 ## Main Features
@@ -24,7 +26,7 @@ locally on XAMPP.
 ## Technologies Used
 
 - PHP 8 (plain PHP pages, no framework)
-- MySQL (database name: `food_bridge`)
+- MySQL (database name: `nourishloop`)
 - HTML, CSS and a little JavaScript
 - XAMPP (Apache + MySQL) for the local server
 - PDO for database queries
@@ -35,7 +37,7 @@ locally on XAMPP.
 2. Start the XAMPP Control Panel and turn on **Apache** and **MySQL**.
 3. Open the browser and go to:
    `http://localhost/nourishloop/setup.php`
-4. Click the setup button. This creates the `food_bridge` database, runs the tables
+4. Click the setup button. This creates the `nourishloop` database, runs the tables
    (schema.sql) and fills the demo data (seed.sql).
 5. After setup finishes, go to the home page:
    `http://localhost/nourishloop/index.php`
